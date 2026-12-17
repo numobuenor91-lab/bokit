@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: `How ${SITE.name} protects your privacy, processes photos locally on your device, and handles cookies, analytics, and advertising.`,
-  alternates: { canonical: "/privacy/" },
+  alternates: { canonical: `${SITE.url}/privacy/` },
 };
 
 export default function Privacy() {

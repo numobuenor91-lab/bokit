@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Free Passport & Visa Photo Studio (AI Background Removal, No Upload)",
   description:
     "Make passport, visa and ID photos online for free with BOKIT. 20+ country presets, automatic face alignment, on-device AI background removal, and 4x6 print sheets.",
-  alternates: { canonical: "/passport-photo/" },
+  alternates: { canonical: `${SITE.url}/passport-photo/` },
 };
 
 export default function PassportPhotoPage() {

@@ -3,7 +3,7 @@ import DocumentBrowser from "@/components/DocumentBrowser";
 import Reveal from "@/components/Reveal";
 import { IconArrow, IconBolt, IconLock, IconNoWatermark, IconPrint } from "@/components/Icons";
 import { PRESETS } from "@/lib/presets";
-import { SITE } from "@/lib/site";
+import { SITE, asset } from "@/lib/site";
 
 export default function Home() {
   const jsonLd = {
@@ -64,7 +64,7 @@ export default function Home() {
 
           <div className="hero-art">
             <img
-              src="/img/hero.webp"
+              src={asset("/img/hero.webp")}
               alt="Passport booklet, visa photo frame, travel stamp, and boarding pass illustration"
               width={1152}
               height={864}
@@ -130,7 +130,7 @@ export default function Home() {
             <article className="feature-card">
               <div className="feature-art">
                 <img
-                  src="/img/privacy.webp"
+                  src={asset("/img/privacy.webp")}
                   alt="Laptop with biometric portrait locked behind a security shield"
                   width={900}
                   height={675}
@@ -151,7 +151,7 @@ export default function Home() {
             <article className="feature-card">
               <div className="feature-art">
                 <img
-                  src="/img/roadmap.webp"
+                  src={asset("/img/roadmap.webp")}
                   alt="World map with travel route, eSIM card, suitcase, and calendar"
                   width={900}
                   height={675}

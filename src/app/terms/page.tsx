@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Terms of Use",
   description: `Terms and conditions governing your use of ${SITE.name} passport photo and travel document tools.`,
-  alternates: { canonical: "/terms/" },
+  alternates: { canonical: `${SITE.url}/terms/` },
 };
 
 export default function Terms() {

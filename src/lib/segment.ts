@@ -1,3 +1,5 @@
+import { asset } from "@/lib/site";
+
 type Segmenter = {
   segment: (img: ImageBitmap) => {
     confidenceMasks?: { width: number; height: number; getAsFloat32Array: () => Float32Array; close: () => void }[];
@@ -12,9 +14,9 @@ async function getSegmenter(): Promise<Segmenter> {
   if (!segmenterPromise) {
     segmenterPromise = (async () => {
       const { ImageSegmenter, FilesetResolver } = await import("@mediapipe/tasks-vision");
-      const fileset = await FilesetResolver.forVisionTasks("/mediapipe/wasm");
+      const fileset = await FilesetResolver.forVisionTasks(asset("/mediapipe/wasm"));
       return (await ImageSegmenter.createFromOptions(fileset, {
-        baseOptions: { modelAssetPath: "/models/selfie_segmenter.tflite", delegate: "CPU" },
+        baseOptions: { modelAssetPath: asset("/models/selfie_segmenter.tflite"), delegate: "CPU" },
         runningMode: "IMAGE",
         outputCategoryMask: false,
         outputConfidenceMasks: true,

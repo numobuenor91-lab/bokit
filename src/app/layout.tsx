@@ -9,18 +9,18 @@ const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], dis
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
+  metadataBase: new URL(`${SITE.url}/`),
   title: { default: `${SITE.name} — Free Passport & Visa Photo Maker`, template: `%s | ${SITE.name}` },
   description:
     "Create biometric passport and visa photos in your browser for 20+ countries. Automatic face alignment, AI background removal, exact file sizes, and 4x6 print sheets — free and private.",
   openGraph: {
     siteName: SITE.name,
     type: "website",
-    images: [{ url: "/img/hero.webp", width: 1152, height: 864, alt: `${SITE.name} passport and visa photo studio` }],
+    images: [{ url: `${SITE.url}/img/hero.webp`, width: 1152, height: 864, alt: `${SITE.name} passport and visa photo studio` }],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/img/hero.webp"],
+    images: [`${SITE.url}/img/hero.webp`],
   },
 };
 

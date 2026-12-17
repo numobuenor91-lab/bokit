@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: `About ${SITE.name}`,
   description: `Learn how ${SITE.name} builds fast, browser-local passport photo and global mobility tools with zero image uploads.`,
-  alternates: { canonical: "/about/" },
+  alternates: { canonical: `${SITE.url}/about/` },
 };
 
 export default function About() {

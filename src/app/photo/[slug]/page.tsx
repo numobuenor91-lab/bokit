@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     description: `Make a ${p.country} ${p.document.toLowerCase()} photo online for free with ${SITE.name}. ${p.widthMm}×${p.heightMm} mm, ${w}×${h} px, ${p.bgName} background${
       p.maxKB ? `, under ${p.maxKB} KB` : ""
     }. Auto-align, AI background cleanup, JPG or 4×6 print sheet. Nothing uploaded.`,
-    alternates: { canonical: `/photo/${p.slug}/` },
+    alternates: { canonical: `${SITE.url}/photo/${p.slug}/` },
   };
 }
 

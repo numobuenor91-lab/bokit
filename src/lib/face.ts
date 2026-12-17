@@ -1,3 +1,5 @@
+import { asset } from "@/lib/site";
+
 export type FaceMetrics = {
   /** All coordinates in source-image pixels */
   crownY: number;
@@ -18,9 +20,9 @@ async function getLandmarker(): Promise<Landmarker> {
   if (!landmarkerPromise) {
     landmarkerPromise = (async () => {
       const { FaceLandmarker, FilesetResolver } = await import("@mediapipe/tasks-vision");
-      const fileset = await FilesetResolver.forVisionTasks("/mediapipe/wasm");
+      const fileset = await FilesetResolver.forVisionTasks(asset("/mediapipe/wasm"));
       return (await FaceLandmarker.createFromOptions(fileset, {
-        baseOptions: { modelAssetPath: "/models/face_landmarker.task", delegate: "CPU" },
+        baseOptions: { modelAssetPath: asset("/models/face_landmarker.task"), delegate: "CPU" },
         runningMode: "IMAGE",
         numFaces: 2,
       })) as unknown as Landmarker;
