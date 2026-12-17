@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://numobuenor91-lab.github.io/bokit/sitemap.xml
